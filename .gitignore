@@ -1,0 +1,8 @@
+.env*
+*.csv
+*.xlsx
+*.RData
+.Rhistory
+.Rproj.user/
+__pycache__/
+private/
